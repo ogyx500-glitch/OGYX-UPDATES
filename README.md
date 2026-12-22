@@ -1,0 +1,1 @@
+OGYX signed APK releases and the public update manifest are published as GitHub Release assets here. The application source remains in the private OGYX-ANDROID repository.
